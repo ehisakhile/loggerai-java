@@ -36,7 +36,7 @@ import javax.crypto.spec.SecretKeySpec;
  * than piling up.
  */
 public final class Client {
-    static final String DEFAULT_ENDPOINT = "https://loggerapp.ehigiator.com/api/v1/ingest/batch";
+    static final String DEFAULT_ENDPOINT = "https://ingest.loggerai.dev/api/v1/ingest/batch";
     static final List<String> KINDS = List.of("requests", "errors", "logs", "checks", "hosts");
     private static final int MAX_BUFFER = 10_000; // per kind; beyond this the oldest go
     private static final int MAX_PER_BATCH = 1_000; // the server's limit per kind
