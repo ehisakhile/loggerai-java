@@ -18,7 +18,7 @@ import java.util.concurrent.Callable;
  * secrets are masked before anything leaves it.
  */
 public final class LoggerAI {
-    public static final String VERSION = "0.2.0";
+    public static final String VERSION = "0.2.1";
     private static volatile Client client;
     private static volatile boolean hooked;
 
